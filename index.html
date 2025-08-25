@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DUSUN PRECET</title>
+    <!-- Favicon = an icon next to the title bar -->
+    <link rel="shortcut icon" href="assets/icon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <body>
+    <!-- Navigation START -->
+    <nav>
+      <a href="index.html" class="logo-link">
+        <h1 class="logo">PRECET</h1>
+      </a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#our-story">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="#Contacts">Contact</a></li>
+      </ul>
+    </nav>
+    <!-- Navigation END -->
+
+    <!-- Header START -->
+    <header class="header" id="Home">
+      <video autoplay muted loop playsinline class="video-bg">
+        <source src="assets/bg_vid.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    
+      <h1 class="main-heading fade-section">DUSUN PRECET</h1>
+      <h1 class="primary-heading fade-section">CREATIVE WEBSITE</h1>
+      <a href="#our-story"><button class="main-btn" style="font-style: poppins;">Scroll</button></a>
+    </header>     
+    <!-- Header END -->
+
+    <!-- Our Story START -->
+    <section id="our-story" class="fade-section">
+      <div class="img-container">
+        <div class="img"></div>
+      </div>
+      <div class="section-content">
+        <div class="title-style">
+          <span class="line"></span>
+          <h1 class="title">Our Story</h1>
+        </div>
+        <p class="justify-text">
+          Dusun Precet di Desa Sumbersuko, Wagir, Malang, terletak di ketinggian 800–1000 mdpl dengan udara sejuk dan pemandangan pegunungan Kawi, kebun, serta ladang hijau. 
+          Warganya mayoritas bekerja sebagai petani, peternak, dan pengrajin lokal dengan semangat gotong royong yang kuat. 
+          Komoditas unggulannya meliputi kopi bercita rasa khas, jeruk segar, lobak, susu sapi perah, mawar tabur, dan sayuran. 
+          Dengan kekayaan alam dan kearifan lokal, Dusun Precet terus berkembang sebagai desa mandiri sekaligus destinasi wisata edukasi dan budaya yang autentik.
+        </p>        
+        <button class="shop-btn" onclick="document.getElementById('umkm').scrollIntoView({ behavior: 'smooth' });">
+          Cek UMKM
+        </button>
+      </div>
+    </section>
+    <!-- Our Story END -->
+
+    <!-- Coffe Section Start -->
+    <section class="coffe-container fade-section" id="umkm">
+      <div class="content-section">
+        <div class="title-style">
+          <h1 class="title-two">
+            UMKM
+          </h1>
+        </div>
+        <p class="justify-text">
+          Dusun Precet tidak hanya dikenal dengan keindahan alam dan kekompakan warganya, tapi juga dengan UMKM-nya yang terus berkembang. 
+          Nama dari UMKM-nya adalah PRECETSHOPPIA.
+          Berbagai produk lokal seperti olahan kopi, kerajinan tangan, hingga karya kreatif lainnya dibuat dengan kualitas yang mampu bersaing di pasar. 
+          Setiap produk punya ciri khas tersendiri yang mencerminkan kearifan lokal. 
+          Penasaran apa saja produknya? Yuk, kepoin PRECETSHOPPIA sekarang!
+        </p>
+        <button class="shop-btn" onclick="document.getElementById('Products').scrollIntoView({ behavior: 'smooth' });">
+          Cek Disini
+        </button>
+      </div>
+      <section class="img-container">
+        <img src="assets/precetshoppia.png" alt="Loading..." class="img-2" />
+      </section>
+    </section>
+    <!-- Coffe Section END -->
+
+    <!-- Video Section START -->
+    <section id="our-video" class="fade-section video-section">
+      <div class="video-container">
+        <iframe 
+          src="https://www.youtube.com/embed/KQqf2CKPX7g"
+          title="Video Dusun Precet"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+     
+      <div class="content-section fade-section">
+        <div class="title-style">
+          <h1 class="title title-six">Sabun Kopi</h1>
+        </div>
+        <p class="justify-text-2">
+          Pada video ini ditampilkan tutorial pembuatan sabun kopi yang dipraktikkan oleh mahasiswa KKN Universitas Merdeka Malang bersama anggota KWT Dusun Precet. 
+          Video ini tidak hanya memperlihatkan langkah-langkah pembuatannya, tetapi juga menyertakan bahan, alat, serta takaran yang tepat. 
+          Sabun kopi hasil karya mahasiswa KKN dan KWT Dusun Precet ini kemudian diproduksi dan dipasarkan sebagai salah satu produk unggulan desa. 
+          Untuk lebih lengkapnya silakan klik videonya ya..
+        </p>
+      </div>
+    </section>    
+    <!-- Video Section END -->
+
+    <!-- Product Section START -->
+    <section class="products fade-section" id="Products">
+      <h1 class="title title-three" style="margin-top: -20px;">Our Products</h1>
+      <section class="cards" style="margin-top: -50px;">
+        <div class="card">
+          <div class="card-img img-one"></div>
+          <div class="product-photo">
+            <img src="img/sabun kopi.png" alt="Sabun Kopi">
+          </div>
+          <div class="card-title title-five">
+            <h1>SABUN KOPI</h1>
+          </div>
+        </div>
+    
+        <div class="card">
+          <div class="card-img img-two"></div>
+    
+          <div class="product-photo">
+            <img src="img/kerupuk lobak.png" alt="Kerupuk Lobak">
+          </div>
+    
+          <div class="card-title title-five">
+            <h1>KERUPUK LOBAK</h1>
+          </div>
+        </div>
+    
+        <div class="card">
+          <div class="card-img img-three"></div>
+    
+          <div class="product-photo">
+            <img src="img/pupuk kopi.png" alt="Pupuk">
+          </div>
+    
+          <div class="card-title title-five">
+            <h1>PUPUK KOPI</h1>
+          </div>
+        </div>
+    
+        <div class="card">
+          <div class="card-img img-four"></div>
+    
+          <div class="product-photo">
+            <img src="img/sabun cuci piring.png" alt="Sabun Cuci Piring">
+          </div>
+    
+          <div class="card-title title-five">
+            <h1>SABUN CUCI PIRING</h1>
+          </div>
+        </div>
+      </section>
+    </section>
+    <!-- Product Section END -->
+    <!-- <hr> = a thematic break or horizontal rule  -->
+    <hr />
+    <!-- Footer START -->
+    <div class="container fade-section">
+      <h1 class="title title-four" style="color:white">Contact US</h1>
+      <div class="social-icons">
+        <a href="https://wa.me/628123456789" target="_blank" class="icon-link">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="https://instagram.com/precetshoppia" target="_blank" class="icon-link">
+          <i class="fab fa-instagram"></i> Instagram
+        </a>
+        <a href="https://www.facebook.com/marketplace/profile/61578980951609/?ref=permalink&mibextid=dXMIcH" target="_blank" class="icon-link">
+          <i class="fab fa-facebook"></i> Facebook
+        </a>
+        <a href="https://www.tiktok.com/@precetshoppia?_t=ZS-8yhyXlOXLvO&_r=1" target="_blank" class="icon-link">
+          <i class="fab fa-tiktok"></i> TikTok
+        </a>
+        <a href="https://id.shp.ee/CFgfXJR" target="_blank" class="icon-link">
+          <i class="fas fa-shopping-bag"></i> Shopee
+        </a>
+      </div>
+    </div>    
+    <!-- Footer END -->
+    <div
+      style="
+        display: flex;
+        justify-content: center;
+        padding: 15px;
+        background-color: #1a1a1a;
+        border-top: 1px solid #333;
+      "
+    >
+      <p
+        style="
+          font-family: Arial, sans-serif;
+          font-size: 14px;
+          color: #aaa;
+          margin: 0;
+        "
+      >
+        &#169; 2025 Copyright by KKN Kelompok 3 HITAKARA - Dusun Precet
+        <!--<a
+          href="https://github.com/yuutoa"
+          target="_blank"
+          style="color: #ddd; text-decoration: underline"
+          >Yuuto Akihiro</a
+        >-->
+      </p>
+    </div>
+    <script src="script.js"></script>       
+  </body>
+</html>
